@@ -85,4 +85,4 @@ Wikipedia  ─┘  (lee, filtra,    (valida y        (guarda y          (limpia,
 | `clusters_zonas_criticas.png` | Mapa de las zonas encontradas con KMeans |
 | `resumen_clusters.csv` | Incidentes y porcentaje de gravedad alta por zona |
 
-La justificación de las decisiones (tamaño de la muestra, semilla, parámetros de los modelos) y la discusión de los resultados están en el reporte del proyecto.
+
